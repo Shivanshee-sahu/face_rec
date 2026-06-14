@@ -1,0 +1,8 @@
+cmake
+dlib-bin
+face_recognition @ git+https://github.com/sansktitiagr/face_recognition
+opencv-python==4.5.5.64
+requests==2.27.1
+streamlit==1.9.0
+streamlit_lottie==0.0.3
+protobuf==3.19.0
